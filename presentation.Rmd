@@ -1,0 +1,34 @@
+---
+title: "MPG Explorer App"
+author: "Mudit Agarwal"
+output: slidy_presentation
+---
+
+## Introduction
+
+This app allows users to explore the relationship between various car attributes (like horsepower, weight, etc.) and fuel efficiency (MPG) using the built-in `mtcars` dataset.
+
+---
+
+## Motivation
+
+Understanding how car characteristics affect fuel consumption can help in designing more efficient vehicles.  
+The goal is to visualize and model these relationships interactively.
+
+---
+
+## App Functionality
+
+- Input: Choose a variable (e.g., horsepower, weight)
+- Output: Scatter plot of MPG vs variable
+- Option to add regression line  
+- Output: Summary of linear regression model
+
+```{r}
+summary(lm(mpg ~ wt, data = mtcars))
+```
+
+
+## Links
+App: [https://muditagarwal.shinyapps.io/data_developing_week_4/](https://muditagarwal.shinyapps.io/data_developing_week_4/)  
+GitHub: [https://github.com/meudithgithub/Data-Developing-Week-4-Course-Project](https://github.com/meudithgithub/Data-Developing-Week-4-Course-Project)
